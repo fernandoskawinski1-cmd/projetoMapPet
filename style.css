@@ -386,3 +386,21 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
 }
+
+.apoio {
+  margin-left: auto;   /* empurra a frase para a direita */
+  padding-right: 3px; /* espaço até a borda */
+  margin-top: 0px;
+  text-align: right;
+}
+
+.apoio a {
+  color: #0b3b5c;      /* ajuste para o azul exato do Figma */
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.apoio a:hover {
+  color: #f7892b;      /* laranja do logo */
+  text-decoration: underline;
+}
