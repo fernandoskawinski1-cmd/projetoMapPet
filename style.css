@@ -85,7 +85,7 @@ a { color: inherit; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 24px; padding: 40px 0 0 6vw;
   overflow: hidden;
-  background: var(--amarelo) url("img/Textura2.png") center / cover;
+  background: var(--amarelo) url("img/Fundoamarelotext.png") center / cover;
 }
 .hero-texto { max-width: 52%; padding-bottom: 40px; }
 .hero h1 {
@@ -123,8 +123,7 @@ a { color: inherit; }
   position: relative; overflow: hidden;
   display: flex; align-items: flex-end; gap: 40px;
   padding: 60px 8% 0 0;
-  background: linear-gradient(rgba(31,122,117,.85), rgba(31,122,117,.85)),
-              url("img/Textura.png") center / cover;
+  background: url("img/Fundoazultex.png") center / cover;
   color: var(--branco);
 }
 .sobre-imagem { flex: 0 0 46%; max-width: 620px; }
@@ -232,8 +231,7 @@ a { color: inherit; }
 /* ===== 9. COMENTÁRIOS ===== */
 .comentarios {
   padding: 40px 5% 80px;
-  background: linear-gradient(rgba(51,190,182,.9), rgba(51,190,182,.9)),
-              url("img/Textura.png") center / cover;
+  background: url("img/Fundoazultex.png") center / cover;
 }
 .comentarios h2 {
   text-align: center; color: var(--branco);
