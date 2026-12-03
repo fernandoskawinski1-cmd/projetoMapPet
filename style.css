@@ -308,7 +308,7 @@ a { color: inherit; }
 .denuncia {
   position: relative; overflow: hidden;
   padding: 24px 6% 40px; min-height: 360px;
-  background: var(--teal-escuro) url("img/Texturadenuncia.png") center / cover;
+  background: var(--teal-escuro) url("img/fundodenuncie1.png") center / cover;
   color: var(--branco);
 }
 .denuncia-pergunta { text-align: center; font-weight: 700; margin-bottom: 20px; }
