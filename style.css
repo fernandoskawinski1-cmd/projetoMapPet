@@ -402,3 +402,7 @@ a { color: inherit; }
   color: #f7892b;      /* laranja do logo */
   text-decoration: underline;
 }
+
+.secao-fundo {
+  background: url("img/Texturacinza.png") center / cover;
+}
