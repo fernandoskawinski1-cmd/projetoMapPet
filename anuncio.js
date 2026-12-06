@@ -36,7 +36,7 @@
     <!-- ETAPA 2 -->
     <form class="passo passo-2" id="form-anuncio" data-passo="2" hidden>
       <h2>Crie seu anúncio para buscas</h2>
-      <p class="passo-sub passo-sub-escuro">Insira informações do animal para começarmos a instantaneamente a espalhar o anúncio por sua comunidade.</p>
+      <p class="passo-sub passo-sub-escuro">Insira informações do animal para começarmos instantaneamente a espalhar o anúncio por nossa comunidade.</p>
 
       <div class="grade">
         <div class="coluna">
