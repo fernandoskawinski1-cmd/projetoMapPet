@@ -53,7 +53,6 @@ window.addEventListener('scroll', atualizarSombra);
 atualizarSombra();
 
 // ===== CARROSSEL (só existe na index) =====
-// Sem esta verificação, a página de animais mostra o erro "Swiper is not defined".
 if (document.querySelector('.carrossel') && typeof Swiper !== 'undefined') {
   const carrossel = new Swiper('.carrossel', {
     slidesPerView: 1,     // celular: 1 cartão
@@ -69,8 +68,30 @@ if (document.querySelector('.carrossel') && typeof Swiper !== 'undefined') {
     navigation: { nextEl: '.proximo', prevEl: '.anterior' },
 
     breakpoints: {
-      600: { slidesPerView: 2, slidesPerGroup: 2 },   // tablet: 2 cartões
-      900: { slidesPerView: 3, slidesPerGroup: 3 }    // desktop: 3 cartões
+      600: { slidesPerView: 2, slidesPerGroup: 2 },
+      900: { slidesPerView: 3, slidesPerGroup: 3 }
     }
   });
 }
+
+// ===== FRASE DE APOIO DO RODAPÉ EM UMA LINHA SÓ =====
+function ajustarApoio() {
+  const texto = document.querySelector('.apoio p');
+  if (!texto) return;
+
+  texto.style.fontSize = '';
+  texto.style.whiteSpace = '';
+  let tamanho = parseFloat(getComputedStyle(texto).fontSize);
+  const largura = texto.parentElement.clientWidth;
+
+  while (texto.scrollWidth > largura && tamanho > 8) {
+    tamanho -= 0.5;
+    texto.style.fontSize = tamanho + 'px';
+  }
+
+  if (texto.scrollWidth > largura) texto.style.whiteSpace = 'normal';
+}
+
+ajustarApoio();
+window.addEventListener('resize', ajustarApoio);
+if (document.fonts) document.fonts.ready.then(ajustarApoio);

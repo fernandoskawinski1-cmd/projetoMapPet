@@ -1,4 +1,4 @@
-/* ===== 1. VARIÁVEIS ===== */
+/* ===== VARIÁVEIS ===== */
 :root {
   --teal: #33BEB6;
   --teal-escuro: #0F4D4A;
@@ -11,7 +11,7 @@
   --cinza-card: #F2F2F2;
 }
 
-/* ===== 2. RESET ===== */
+/* ===== RESET ===== */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
@@ -24,7 +24,7 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 [hidden] { display: none !important; }
 
-/* ===== 3. CABEÇALHO ===== */
+/* ===== CABEÇALHO ===== */
 .header {
   position: sticky; top: 0; z-index: 30;
   background: var(--teal);
@@ -58,7 +58,7 @@ a { color: inherit; }
   font-size: 1.15rem; font-style: italic;
 }
 
-/* ===== 4. MENU LATERAL ===== */
+/* ===== MENU LATERAL ===== */
 .menu {
   position: fixed; top: 65px; left: 0; z-index: 20;   /* começa logo abaixo do cabeçalho */
   height: calc(100% - 65px); width: 260px; max-width: 80%;
@@ -79,7 +79,7 @@ a { color: inherit; }
 .menu-fundo { position: fixed; inset: 0; z-index: 15; background: rgba(0,0,0,.35); }
 @keyframes deslizar { from { transform: translateX(-100%); } to { transform: none; } }
 
-/* ===== 5. HERO ===== */
+/* ===== HERO ===== */
 .hero {
   min-height: 520px;
   display: flex; align-items: center; justify-content: space-between;
@@ -118,7 +118,7 @@ a { color: inherit; }
 }
 .hero-imagem img { display: block; width: 100%; height: auto; }
 
-/* ===== 6. SOBRE ===== */
+/* ===== SOBRE ===== */
 .sobre {
   position: relative; overflow: hidden;
   display: flex; align-items: flex-end; gap: 40px;
@@ -138,7 +138,7 @@ a { color: inherit; }
 .sobre-texto p { font-size: clamp(1rem, 1.6vw, 1.1rem); line-height: 1.7; max-width: 60ch; }
 .sobre-texto p + p { margin-top: 12px; }
 
-/* ===== 7. PETS DIVULGADOS ===== */
+/* ===== PETS DIVULGADOS ===== */
 .divulgados { padding: 36px 5% 30px; }
 .divulgados-topo {
   display: flex; justify-content: space-between; align-items: baseline;
@@ -228,7 +228,7 @@ a { color: inherit; }
   transform: translate(50%, -50%) scale(.6); white-space: nowrap; opacity: .5;
 }
 
-/* ===== 9. COMENTÁRIOS ===== */
+/* ===== COMENTÁRIOS ===== */
 .comentarios {
   padding: 40px 5% 80px;
   background: url("img/Fundoazultex.png") center / cover;
@@ -275,7 +275,7 @@ a { color: inherit; }
   font-size: .7rem; padding: 3px 28px; border-radius: 6px;
 }
 
-/* ===== 10. PATROCINADORES ===== */
+/* ===== PATROCINADORES ===== */
 .patrocinadores { padding: 40px 5%; background: var(--branco); }
 .patrocinadores-caixa {
   max-width: 1000px; margin: 0 auto;
@@ -302,7 +302,7 @@ a { color: inherit; }
 }
 .patrocinadores-caixa::after { content: ""; display: block; clear: both; }
 
-/* ===== 11. DENÚNCIA ===== */
+/* ===== DENÚNCIA ===== */
 .denuncia {
   position: relative; overflow: hidden;
   padding: 24px 6% 40px; min-height: 360px;
@@ -321,7 +321,7 @@ a { color: inherit; }
   width: min(38%, 360px); object-fit: contain;
 }
 
-/* ===== 12. RODAPÉ ===== */
+/* ===== RODAPÉ ===== */
 .footer { background: var(--amarelo); padding: 24px 5% 16px; }
 .footer-topo {
   display: flex; justify-content: space-between; align-items: center;
@@ -338,7 +338,7 @@ a { color: inherit; }
 .menu-rodape a:hover { color: var(--laranja-escuro); }
 .copyright { margin-top: 6px; font-size: .8rem; color: var(--laranja-escuro); }
 
-/* ===== 13. TABLET ===== */
+/* ===== TABLET ===== */
 @media (max-width: 900px) {
   .numeros { flex-direction: column; }
   .numero-destaque .numero-icone, .numero-icone { width: 130px; height: 130px; }
@@ -348,13 +348,12 @@ a { color: inherit; }
   .patrocinadores-logos { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ===== 14. CELULAR ===== */
+/* ===== CELULAR ===== */
 @media (max-width: 768px) {
   .header { padding: 10px 16px; }
   .link-apoie { font-size: 1rem; }
   .logo-img { height: 36px; }
 
-  /* imagens encostadas na borda da tela: hero no canto inferior direito, sobre no inferior esquerdo */
   .hero { flex-direction: column; text-align: center; padding: 30px 0 0; gap: 24px; }
   .hero-texto { max-width: 100%; padding: 0 20px; }
   .botoes { justify-content: center; }
@@ -380,30 +379,35 @@ a { color: inherit; }
   .card-status { font-size: 1.1rem; }
 }
 
-/* Respeita quem prefere menos movimento */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
 }
 
 .apoio {
-  margin-left: auto;   /* empurra a frase para a direita */
-  padding-right: 3px; /* espaço até a borda */
+  margin-left: auto;
+  padding-right: 3px;
   margin-top: 0px;
   text-align: right;
 }
 
 .apoio a {
-  color: #0b3b5c;      /* ajuste para o azul exato do Figma */
+  color: #0b3b5c;
   font-weight: bold;
   text-decoration: none;
 }
 
 .apoio a:hover {
-  color: #f7892b;      /* laranja do logo */
+  color: #f7892b;
   text-decoration: underline;
 }
 
 .secao-fundo {
   background: url("img/Texturacinza.png") center / cover;
+}
+
+.apoio p { white-space: nowrap; }
+
+@media (max-width: 768px) {
+  .apoio { margin: 0 -3%; padding-right: 0; text-align: center; }
 }
