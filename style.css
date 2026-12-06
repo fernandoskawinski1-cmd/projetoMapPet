@@ -354,14 +354,15 @@ a { color: inherit; }
   .link-apoie { font-size: 1rem; }
   .logo-img { height: 36px; }
 
-  .hero { flex-direction: column; text-align: center; padding: 30px 20px 0; }
-  .hero-texto { max-width: 100%; padding-bottom: 0; }
+  /* imagens encostadas na borda da tela: hero no canto inferior direito, sobre no inferior esquerdo */
+  .hero { flex-direction: column; text-align: center; padding: 30px 0 0; gap: 24px; }
+  .hero-texto { max-width: 100%; padding: 0 20px; }
   .botoes { justify-content: center; }
-  .hero-imagem { width: 85%; }
+  .hero-imagem { flex: none; width: 100%; max-width: none; align-self: flex-end; }
 
-  .sobre { flex-direction: column; align-items: center; padding: 40px 6% 0; gap: 24px; }
-  .sobre-texto { order: 1; padding-bottom: 0; }
-  .sobre-imagem { order: 2; flex-basis: auto; width: 90%; }
+  .sobre { flex-direction: column; align-items: stretch; padding: 40px 0 0; gap: 24px; }
+  .sobre-texto { order: 1; padding: 0 6%; }
+  .sobre-imagem { order: 2; flex: none; width: 100%; max-width: none; align-self: flex-start; }
 
   .denuncia { padding-bottom: 260px; }
   .denuncia-img { width: 70%; max-width: 280px; right: 0; }
