@@ -77,7 +77,7 @@ Procure manter o código organizado e escrever mensagens de commit claras, descr
 
 ## 🧑‍💻 Equipe
 
-| Integrante | Responsabilidade |
+| Integrantes | Responsabilidades |
 |---|---|
 | Fernando | Product Owner (P.O.) |
 | Victor | Scrum Master |
