@@ -11,8 +11,8 @@ O projeto surgiu diante das dificuldades enfrentadas por tutores para divulgar o
 - 🏠 Facilitar o reencontro de animais desaparecidos com seus tutores.
 - 🐶 Permitir a divulgação de animais perdidos e encontrados.
 - 📋 Reunir informações importantes em um só lugar.
-- 🤝 Conectar tutores, pessoas que encontram animais, ONGs, protetores independentes e interessados em adoção.
 - ❤️ Incentivar a conscientização e a proteção animal.
+- 🤝 Conectar tutores, pessoas que encontram animais, ONGs, protetores independentes e interessados em adoção.
 
 ### 💻 Tecnologias
 
